@@ -1,5 +1,12 @@
 const toggle = document.querySelector('[data-menu-toggle]');
 const navigation = document.querySelector('[data-navigation]');
+const interestForm = document.querySelector('[data-interest-form]');
+
+interestForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const status = interestForm.querySelector('.form-status');
+  if (status) status.textContent = 'This is a demo. Your details have not been sent or saved.';
+});
 
 function setMenu(open) {
   navigation?.classList.toggle('is-open', open);

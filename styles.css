@@ -69,6 +69,8 @@ p { text-wrap: pretty; }
 .fields { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; margin-bottom: 20px; }
 label { display: grid; gap: 8px; font-size: .95rem; font-weight: 700; }
 input { width: 100%; min-height: 48px; padding: 10px; border: 1px solid #819788; border-radius: 8px; background: #f7f8f5; font-size: 1rem; }
+.form-status:empty { display: none; }
+.form-status { font-size: .95rem; }
 .footer { background: #103a24; color: white; padding: 54px 0; }
 .footer-grid { display: flex; justify-content: space-between; gap: 40px; }
 .footer img { width: 80px; height: 54px; object-fit: contain; }
